@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Alegreya+Sans:wght@300;400;700&display=swap');
+:root{
+	--color-general:#686868;
+	--color-titulos:#303030;
+	--color-hover-menu:#FE8F01;
+	--fondo-header:#202020;
+	--fondo-footer: #353330;
+	--letra-footer: #777;
+}
+body{
+	font-family: 'Alegreya Sans', sans-serif;
+	font-size: 17px;
+	color: #666;
+}
+header{
+	background-color: var(--fondo-header);
+}
+
+h1{ 
+font-size: 80px;
+margin-bottom: 20px; 	
+
+}
+
+h6{
+font-size: 18px;	
+	
+}
+
+#hero{
+	background-image:url("../img/hero-image.jpg");
+	background-size: cover;
+ 	background-position:center;
+ 	padding: 15% 0;
+	text-align: center;
+	color:#fff;
+}
+
+.hero-p{
+font-size:28px;	
+	
+	
+}
+
+.btn-more{ 
+background-color: var(--color-titulos);
+color: #fff;
+border-radius: 0;
+padding: 15px 25px;
+font-weight:600;
+	
+}
+
+.btn-more:hover{
+background-color: var(--color-hover-menu);	
+color: #000;
+border: 0px solid #000;		
+}
+
+.btn-contact{ 
+color: #fff;
+border-radius: 0;	
+padding: 15px 25px;
+font-weight:600;
+border-color:#FFFFFF;	
+}
+
+.btn-contact:hover{
+background-color: var(--color-hover-menu);	
+		
+}
+
+#our_baking{
+	
+	
+	
+}
+
+.bake_tittle {
+	font-size: 2.5rem;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.bake_subtittle {
+	text-align: center;
+	max-width: 700px;
+	margin: 0 auto 50px;
+	line-height: 1.8;
+}
+
+#our_baking .bakery {
+	border: none;
+	text-align: center;
+	margin-bottom: 30px;
+}
+#our_baking .bake_img {
+	height: 300px;
+	object-fit: cover;
+}
+#our_baking .bk_title {
+	font-size: 1.5rem;
+	margin: 20px 0 15px;
+}
+#our_baking .bk_text {
+	line-height: 1.8;
+	color: var(--color-general);
+}
+
+
+
+footer{
+	background-color: var(--fondo-footer);
+	padding: 15px 0;
+	color: var(--letra-footer);
+	text-align: center;
+}
+footer img {
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
